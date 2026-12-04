@@ -1,5 +1,5 @@
 # Presentación
 
-— Andres Felipe Pabon Ardila
-— Mesa #4
--  Velora
+- Andres Felipe Pabon Ardila
+- Mesa #4
+- Velora
