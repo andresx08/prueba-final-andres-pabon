@@ -1,5 +1,5 @@
 # Presentación
 
-- **Nombre completo** — [Tu nombre completo]
-- **Mesa** — [Tu número de mesa]
-- **Proyecto formativo** — [Nombre de tu proyecto]
+— Andres Felipe Pabon Ardila
+— Mesa #4
+-  Velora
